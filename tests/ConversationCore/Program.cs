@@ -25,18 +25,22 @@ try
     catalog.Invalidate();
     Check(catalog.State == RuntimeAvailability.Unknown && catalog.Models.Count == 0, "cancelled discovery returns to unknown");
 
-    // Golden strings: byte-identical to the text Snapshot() produced before it delegated to WorldFacts.
-    var freshWorld = new WorldState(true, PlayerBiome.ForestOrUnderground, false, false, false, false, false, false, false, false);
-    Check(WorldFacts.Render(freshWorld) == "Time: day. Biome: forest or underground. Hardmode: False. Defeated bosses: . Do not reveal events or enemies beyond this progression.", "world facts: fresh world");
-    var lateWorld = new WorldState(false, PlayerBiome.Dungeon, true, true, true, true, true, true, false, false);
-    Check(WorldFacts.Render(lateWorld) == "Time: night. Biome: dungeon. Hardmode: True. Defeated bosses: Eye of Cthulhu, world evil boss, Skeletron, a mechanical boss, Plantera. Do not reveal events or enemies beyond this progression.", "world facts: boss order and night");
+    // Golden strings pin the exact production world-facts text.
+    var freshWorld = new WorldState(true, PlayerBiome.ForestOrUnderground, false, false, false, false, false, false, false, false, false, false, false);
+    Check(WorldFacts.Render(freshWorld) == "Time: day. Biome: forest or underground. Hardmode: False. Defeated bosses: . Next challenges you may mention: Eye of Cthulhu. Do not reveal bosses, enemies or events beyond these.", "world facts: fresh world");
+    var partialMechs = new WorldState(false, PlayerBiome.Dungeon, true, true, true, true, false, true, false, false, false, false, false);
+    Check(WorldFacts.Render(partialMechs) == "Time: night. Biome: dungeon. Hardmode: True. Defeated bosses: Eye of Cthulhu, world evil boss, Skeletron, The Twins. Next challenges you may mention: The Destroyer, Skeletron Prime. Do not reveal bosses, enemies or events beyond these.", "world facts: partial mechanical tier withholds Plantera");
+    var finished = new WorldState(true, PlayerBiome.ForestOrUnderground, true, true, true, true, true, true, true, true, true, true, true);
+    Check(WorldFacts.NextChallenges(finished).Count == 0 && WorldFacts.Render(finished).Contains("Next challenges you may mention: none."), "world facts: nothing left renders none");
+    var skipped = new WorldState(true, PlayerBiome.ForestOrUnderground, false, false, false, true, false, false, false, false, false, false, false);
+    Check(string.Join("|", WorldFacts.NextChallenges(skipped)) == "Eye of Cthulhu|world evil boss|Wall of Flesh", "world facts: skipped bosses stay allowed");
     // PromptBuilder clips world facts to 400 bytes from the end, which would drop the spoiler rule first.
     int largestFacts = 0;
     foreach (var biome in Enum.GetValues<PlayerBiome>())
-        for (int flags = 0; flags < 512; flags++)
+        for (int flags = 0; flags < 4096; flags++)
         {
             bool Bit(int i) => (flags & (1 << i)) != 0;
-            var text = WorldFacts.Render(new WorldState(Bit(0), biome, Bit(1), Bit(2), Bit(3), Bit(4), Bit(5), Bit(6), Bit(7), Bit(8)));
+            var text = WorldFacts.Render(new WorldState(Bit(0), biome, Bit(1), Bit(2), Bit(3), Bit(4), Bit(5), Bit(6), Bit(7), Bit(8), Bit(9), Bit(10), Bit(11)));
             largestFacts = Math.Max(largestFacts, Encoding.UTF8.GetByteCount(text));
         }
     Check(largestFacts <= 400, $"world facts fit the 400-byte prompt clip (largest {largestFacts})");

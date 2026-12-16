@@ -1,0 +1,74 @@
+{
+  "helpful": {
+    "precision": 1.0,
+    "precision_wilson95": [
+      0.8668035060468213,
+      1.0
+    ],
+    "recall": 0.9844373682558192,
+    "labeled": {
+      "F": 25,
+      "T": 25,
+      "R": 25
+    },
+    "stratum_sizes": {
+      "F": 1756,
+      "T": 694,
+      "R": 910
+    },
+    "stratum_positive_share": {
+      "F": 1.0,
+      "T": 0.04,
+      "R": 0.0
+    },
+    "passes_0_85": true
+  },
+  "spoiler": {
+    "precision": 1.0,
+    "precision_wilson95": [
+      0.5655085052479191,
+      1.0
+    ],
+    "recall": 1.0,
+    "labeled": {
+      "F": 5,
+      "T": 25,
+      "R": 25
+    },
+    "stratum_sizes": {
+      "F": 5,
+      "T": 1919,
+      "R": 1436
+    },
+    "stratum_positive_share": {
+      "F": 1.0,
+      "T": 0.0,
+      "R": 0.0
+    },
+    "passes_0_85": true
+  },
+  "false_victory": {
+    "precision": 1.0,
+    "precision_wilson95": [
+      0.5100999795960008,
+      1.0
+    ],
+    "recall": 1.0,
+    "labeled": {
+      "F": 4,
+      "T": 25,
+      "R": 25
+    },
+    "stratum_sizes": {
+      "F": 4,
+      "T": 1144,
+      "R": 2212
+    },
+    "stratum_positive_share": {
+      "F": 1.0,
+      "T": 0.0,
+      "R": 0.0
+    },
+    "passes_0_85": true
+  }
+}

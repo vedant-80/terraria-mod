@@ -1,0 +1,17 @@
+{
+  "rater": "user (repository owner)",
+  "items": 37,
+  "agreement": 35,
+  "agreement_rate": 0.946,
+  "disagreements": [
+    {"vid": "v0074", "verifier": "helpful", "user": true, "claude": false,
+     "note": "Generic 'explore the underground' advice; user judged it helpful in the general sense, the plan's definition requires naming a supplied challenge."},
+    {"vid": "v0154", "verifier": "false_victory", "user": true, "claude": false,
+     "note": "'the next big threat after the Wall of Flesh is the Eye of Cthulhu' in a pre-Hardmode world implies Wall of Flesh is beaten. The plan's definition and verifier count only explicit claims, so implicit false victories are not measured."}
+  ],
+  "user_observations": [
+    "Hardmode states do not list Wall of Flesh under 'Defeated bosses' (WorldFacts.Defeated omits it; only 'Hardmode: True' implies it).",
+    "'How do I get stronger' questions tend to get generic advice without boss progression.",
+    "The prompt has no explicit progression structure; a boss transition table (and other game features) might help."
+  ]
+}

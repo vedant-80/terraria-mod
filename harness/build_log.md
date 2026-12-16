@@ -169,3 +169,11 @@ Append evidence for meaningful validation runs. Keep failures: they are useful d
 - Build: `harness/dev/build.sh`: compile + package, 0 warnings / 0 errors. `harness/helpers/build.sh` without the dev env fails at packaging (FNA3D native library not on the search path) — environment, not code.
 - `git diff --check` PASS.
 - Not run: in-game check that the Talk conversation sends the same facts (the code path change is mechanical, but no gameplay evidence); independent reviewer pass.
+
+### 2026-12-16 — Experiment 1 (helpful-and-spoiler-free Guide), branch `exp/e1-helpful-guide`
+
+- Product change: tiered next-challenge line in `WorldFacts.Render`, per-mech and Cultist flags, personality rules allow defeated/next bosses. Core: PASS 46 assertions. Compile + package 0 warnings / 0 errors (Debug); Release compile 0 errors with `/e1state` absent (checked in the DLL).
+- Harness: `python3 -m unittest discover -s tests -t .` in `experiments/e1-helpful-guide`: 13 tests OK. Exporter wrote 184 cases (max world facts 294 bytes).
+- Scored run: 3,440 calls, 0 errors, harness hashes matched the manifest at analysis. Outcome per PLAN.md: Supported, R1 +31.1 pp over B0 (Holm p 0.0001); R2 0.0 pp. Details in `experiments/e1-helpful-guide/RESULTS.md`.
+- Validation: 184 blind labels, all three verifiers pass 0.85; owner spot-check agreed 35/37.
+- Not run: in-game Talk UI with the new prompt (demonstration pending), Windows build verified only by copying the Debug package into the Windows Mods folder, not by loading it.
