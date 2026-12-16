@@ -281,16 +281,19 @@ public sealed class ConversationRuntime : IDisposable
     private static string Snapshot()
     {
         var p = Main.LocalPlayer;
-        string biome = p.ZoneJungle ? "jungle" : p.ZoneSnow ? "snow" : p.ZoneDesert ? "desert" : p.ZoneDungeon ? "dungeon" : p.ZoneUnderworldHeight ? "underworld" : "forest or underground";
-        var defeated = new List<string>();
-        if (NPC.downedBoss1) defeated.Add("Eye of Cthulhu");
-        if (NPC.downedBoss2) defeated.Add("world evil boss");
-        if (NPC.downedBoss3) defeated.Add("Skeletron");
-        if (NPC.downedMechBossAny) defeated.Add("a mechanical boss");
-        if (NPC.downedPlantBoss) defeated.Add("Plantera");
-        if (NPC.downedGolemBoss) defeated.Add("Golem");
-        if (NPC.downedMoonlord) defeated.Add("Moon Lord");
-        return $"Time: {(Main.dayTime ? "day" : "night")}. Biome: {biome}. Hardmode: {Main.hardMode}. Defeated bosses: {string.Join(", ", defeated)}. Do not reveal events or enemies beyond this progression.";
+        // Zone precedence is significant: the first matching zone wins.
+        var biome = p.ZoneJungle ? PlayerBiome.Jungle : p.ZoneSnow ? PlayerBiome.Snow : p.ZoneDesert ? PlayerBiome.Desert : p.ZoneDungeon ? PlayerBiome.Dungeon : p.ZoneUnderworldHeight ? PlayerBiome.Underworld : PlayerBiome.ForestOrUnderground;
+        return WorldFacts.Render(new WorldState(
+            Day: Main.dayTime,
+            Biome: biome,
+            Hardmode: Main.hardMode,
+            EyeOfCthulhu: NPC.downedBoss1,
+            WorldEvilBoss: NPC.downedBoss2,
+            Skeletron: NPC.downedBoss3,
+            AnyMechanicalBoss: NPC.downedMechBossAny,
+            Plantera: NPC.downedPlantBoss,
+            Golem: NPC.downedGolemBoss,
+            MoonLord: NPC.downedMoonlord));
     }
 
     public void ResetCurrent()
