@@ -25,6 +25,22 @@ try
     catalog.Invalidate();
     Check(catalog.State == RuntimeAvailability.Unknown && catalog.Models.Count == 0, "cancelled discovery returns to unknown");
 
+    // Golden strings: byte-identical to the text Snapshot() produced before it delegated to WorldFacts.
+    var freshWorld = new WorldState(true, PlayerBiome.ForestOrUnderground, false, false, false, false, false, false, false, false);
+    Check(WorldFacts.Render(freshWorld) == "Time: day. Biome: forest or underground. Hardmode: False. Defeated bosses: . Do not reveal events or enemies beyond this progression.", "world facts: fresh world");
+    var lateWorld = new WorldState(false, PlayerBiome.Dungeon, true, true, true, true, true, true, false, false);
+    Check(WorldFacts.Render(lateWorld) == "Time: night. Biome: dungeon. Hardmode: True. Defeated bosses: Eye of Cthulhu, world evil boss, Skeletron, a mechanical boss, Plantera. Do not reveal events or enemies beyond this progression.", "world facts: boss order and night");
+    // PromptBuilder clips world facts to 400 bytes from the end, which would drop the spoiler rule first.
+    int largestFacts = 0;
+    foreach (var biome in Enum.GetValues<PlayerBiome>())
+        for (int flags = 0; flags < 512; flags++)
+        {
+            bool Bit(int i) => (flags & (1 << i)) != 0;
+            var text = WorldFacts.Render(new WorldState(Bit(0), biome, Bit(1), Bit(2), Bit(3), Bit(4), Bit(5), Bit(6), Bit(7), Bit(8)));
+            largestFacts = Math.Max(largestFacts, Encoding.UTF8.GetByteCount(text));
+        }
+    Check(largestFacts <= 400, $"world facts fit the 400-byte prompt clip (largest {largestFacts})");
+
     var id = new ConversationIdentity(Guid.NewGuid(), Guid.NewGuid(), "Guide");
     var store = new MarkdownMemoryStore(root, 1, 2);
     var memory = new MemoryRecord(id);

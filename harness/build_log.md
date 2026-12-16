@@ -161,3 +161,11 @@ Append evidence for meaningful validation runs. Keep failures: they are useful d
 - Generated package: `/home/vdnt/.local/share/Terraria/tModLoader/Mods/terraria-mod.tmod`, outside repository; no package/game libraries/SDK/local targets are committed.
 - Static checks: sprite preflight PASS; localization JSON, duplicate-key rejection, literal key references and four dynamic runtime-state variants PASS; git diff --check PASS. Initial ad-hoc key scanner incorrectly matched C# identifiers; narrowed it to quoted literal keys, then passed. No code change was needed for that scanner failure.
 - Not run: in-game native-row rendering/typing/paste/IME, focus transitions, click-through isolation, long Nurse prices/localization/UI scales, live Ollama states/readiness, controller or dedicated-server smoke tests. Follow docs/VALIDATION.md; packaging is not gameplay evidence. No screenshots or runtime UI pass claimed.
+
+### 2026-12-16 — WorldFacts.Render refactor (branch `refactor/world-facts-render`)
+
+- Scope: pure refactor for offline experiments. World-facts text moved from `ConversationRuntime.Snapshot()` into Terraria-free `Conversations/WorldFacts.cs` (`WorldState` + `WorldFacts.Render`); `Snapshot()` now only reads game globals. Output text intentionally unchanged; the next-tier spoiler rule is a separate, later change. Summary-cap mismatch filed as #3.
+- Core: `dotnet run --project tests/ConversationCore/ConversationCore.csproj`: PASS 44 core assertions (41 existing + 3 new: two golden strings matching the previous format, and all 3,072 WorldState combinations render ≤ 400 bytes).
+- Build: `harness/dev/build.sh`: compile + package, 0 warnings / 0 errors. `harness/helpers/build.sh` without the dev env fails at packaging (FNA3D native library not on the search path) — environment, not code.
+- `git diff --check` PASS.
+- Not run: in-game check that the Talk conversation sends the same facts (the code path change is mechanical, but no gameplay evidence); independent reviewer pass.
