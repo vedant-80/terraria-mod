@@ -290,9 +290,12 @@ public sealed class ConversationRuntime : IDisposable
             EyeOfCthulhu: NPC.downedBoss1,
             WorldEvilBoss: NPC.downedBoss2,
             Skeletron: NPC.downedBoss3,
-            AnyMechanicalBoss: NPC.downedMechBossAny,
+            Destroyer: NPC.downedMechBoss1,
+            Twins: NPC.downedMechBoss2,
+            SkeletronPrime: NPC.downedMechBoss3,
             Plantera: NPC.downedPlantBoss,
             Golem: NPC.downedGolemBoss,
+            LunaticCultist: NPC.downedAncientCultist,
             MoonLord: NPC.downedMoonlord));
     }
 
