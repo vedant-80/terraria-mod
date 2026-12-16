@@ -88,3 +88,14 @@ The absence of another entry is not permission to invent project canon.
 - Consequences: Players install a runtime/model; hardware and roleplay quality vary. Models never execute tools or access secrets. Output is untrusted; deterministic limits contain affinity effects, without promising perfect injection immunity. Preserve and archive legacy weapons outside compilation/packaging; existing saved items become unloaded items. No networking or cloud service added.
 - Validation: baseline/final build helper, standalone core boundary/failure tests, independent review and documented manual gameplay checks.
 - Supersedes: ADR-005 weapon feature direction only; iteration recipe policy remains for any future craftable items.
+
+### ADR-008: Remove retired weapon content, tooling and Dirt Block recipe policy
+
+- Date: 2026-12-16
+- Status: accepted
+- Deciders: repository creator
+- Context: Weapon work was retired in ADR-006, but its archive, orphan sprites, sprite tooling, weapon layout rules and iteration recipe policy remained, and the orphan sprites and design art were still packaged into the mod.
+- Decision: Delete `archive/`, the orphan `Content/` sprites, `designs/`, the sprite resize helper and weapon asset preflight, `harness/asset-pipeline.md` and the Sprite Artist role. End the one-Dirt-Block iteration recipe policy. Exclude contributor docs (`agents/`, `harness/`, `docs/`, root guidance files) from the mod package via `build.txt` buildIgnore.
+- Consequences: Recovery of the Imperial weapons is via git history only. Saved ImperialSword items remain unloaded items; no world/item migration. Any future craftable item needs a deliberate recipe decision.
+- Validation: build helper compile, standalone core tests, package contents inspected.
+- Supersedes: ADR-004; ADR-005; the sprite-resizing part of ADR-003; the recipe-policy note in ADR-006.

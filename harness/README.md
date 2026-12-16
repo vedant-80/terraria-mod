@@ -21,7 +21,6 @@ One agent may fill several roles on small tasks, but it must still apply each ro
 - `build_log.md`: append-only validation evidence.
 - `review-checklist.md`: completion gate.
 - `validation-matrix.md`: minimum checks by change type.
-- `asset-pipeline.md`: sprite and media contracts.
 - `context-map.md`: where agents should look before acting.
 - `templates/`: repeatable task, handoff, ADR, and asset specifications.
 

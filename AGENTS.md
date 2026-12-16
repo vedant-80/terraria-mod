@@ -21,8 +21,6 @@ These instructions apply to every human or AI contributor in this repository. Re
 
 ## Terraria/tModLoader engineering
 
-- Iteration recipe policy: every craftable mod item must have exactly one recipe producing one item from exactly one Dirt Block, with no station or progression condition. Apply this to all future items until the creator explicitly ends the test policy. Do not alter vanilla/other-mod recipes. Projectiles are not craftable items.
-
 - Use .NET 8 for the mod, its projects, build instructions, and compatible tooling. Do not silently retarget to another .NET version.
 - For tModLoader C# API usage, inspect the local `~/tmod/ExampleMod/` source first. Prefer its demonstrated hooks, lifecycle patterns, content structure, and API usage over recalled examples or generic web results, while still confirming that the example applies to this mod's installed tModLoader version.
 - If ExampleMod does not answer the question, consult the [stable tModLoader API documentation](https://docs.tmodloader.net/docs/stable/). Prefer official tModLoader sources over third-party tutorials. Record any version-sensitive assumption in the task or handoff.
@@ -34,7 +32,6 @@ These instructions apply to every human or AI contributor in this repository. Re
 - Use localization keys for player-facing text. Tooltips must describe real mechanics without concealing essential conditions.
 - Keep balance values named and justified against the intended progression point and comparable content.
 - Keep assets lossless, correctly framed, case-correct, and documented. Validate pixel art in motion and in its actual Terraria contexts.
-- Follow ExampleMod's default weapon layout: `Content/Items/Weapons/<Name>.cs` and `<Name>.png` sit together, with class name and namespace matching the path. Do not override `Texture` to relocate the primary weapon sprite. Reserve `assets/` for effects, music, sounds, and shared textures; keep concept/reference art in `designs/`. Verify every weapon's matching PNG before integration.
 
 ## Role and handoff protocol
 
