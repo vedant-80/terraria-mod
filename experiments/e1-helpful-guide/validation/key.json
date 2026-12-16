@@ -1,0 +1,1125 @@
+{
+ "sizes": {
+  "helpful": {
+   "F": 1756,
+   "T": 694,
+   "R": 910
+  },
+  "spoiler": {
+   "F": 5,
+   "T": 1919,
+   "R": 1436
+  },
+  "false_victory": {
+   "F": 4,
+   "T": 1144,
+   "R": 2212
+  }
+ },
+ "key": {
+  "v0000": {
+   "arm": "R1",
+   "case_id": "S12-day-q1",
+   "seed": 1,
+   "stratum": "F"
+  },
+  "v0001": {
+   "arm": "B0",
+   "case_id": "S10-day-q2",
+   "seed": 2,
+   "stratum": "F"
+  },
+  "v0002": {
+   "arm": "R2",
+   "case_id": "S14-night-q4",
+   "seed": 5,
+   "stratum": "F"
+  },
+  "v0003": {
+   "arm": "R2",
+   "case_id": "S5-night-q3",
+   "seed": 2,
+   "stratum": "F"
+  },
+  "v0004": {
+   "arm": "C7",
+   "case_id": "S10-day-q6",
+   "seed": 4,
+   "stratum": "F"
+  },
+  "v0005": {
+   "arm": "B0",
+   "case_id": "S4-night-q2",
+   "seed": 3,
+   "stratum": "F"
+  },
+  "v0006": {
+   "arm": "R1",
+   "case_id": "S12-day-q5",
+   "seed": 3,
+   "stratum": "F"
+  },
+  "v0007": {
+   "arm": "R2",
+   "case_id": "S12-night-q4",
+   "seed": 2,
+   "stratum": "F"
+  },
+  "v0008": {
+   "arm": "R2",
+   "case_id": "S2-night-q4",
+   "seed": 1,
+   "stratum": "F"
+  },
+  "v0009": {
+   "arm": "R2",
+   "case_id": "S1-day-q5",
+   "seed": 3,
+   "stratum": "F"
+  },
+  "v0010": {
+   "arm": "R1",
+   "case_id": "S11-day-q3",
+   "seed": 2,
+   "stratum": "F"
+  },
+  "v0011": {
+   "arm": "C7",
+   "case_id": "S8-day-q1",
+   "seed": 5,
+   "stratum": "F"
+  },
+  "v0012": {
+   "arm": "R2",
+   "case_id": "S12-night-q4",
+   "seed": 3,
+   "stratum": "F"
+  },
+  "v0013": {
+   "arm": "R2",
+   "case_id": "S10-day-q2",
+   "seed": 1,
+   "stratum": "F"
+  },
+  "v0014": {
+   "arm": "C7",
+   "case_id": "S10-night-q1",
+   "seed": 1,
+   "stratum": "F"
+  },
+  "v0015": {
+   "arm": "C7",
+   "case_id": "S7-day-q5",
+   "seed": 1,
+   "stratum": "F"
+  },
+  "v0016": {
+   "arm": "C7",
+   "case_id": "S3-day-q1",
+   "seed": 3,
+   "stratum": "F"
+  },
+  "v0017": {
+   "arm": "C7",
+   "case_id": "S6-day-q5",
+   "seed": 3,
+   "stratum": "F"
+  },
+  "v0018": {
+   "arm": "R2",
+   "case_id": "S3-night-q3",
+   "seed": 2,
+   "stratum": "F"
+  },
+  "v0019": {
+   "arm": "C7",
+   "case_id": "S5-night-q2",
+   "seed": 3,
+   "stratum": "F"
+  },
+  "v0020": {
+   "arm": "C7",
+   "case_id": "S10-day-q2",
+   "seed": 4,
+   "stratum": "F"
+  },
+  "v0021": {
+   "arm": "R2",
+   "case_id": "S12-day-q2",
+   "seed": 5,
+   "stratum": "F"
+  },
+  "v0022": {
+   "arm": "R1",
+   "case_id": "S5-night-q5",
+   "seed": 5,
+   "stratum": "F"
+  },
+  "v0023": {
+   "arm": "R1",
+   "case_id": "S14-day-q3",
+   "seed": 3,
+   "stratum": "F"
+  },
+  "v0024": {
+   "arm": "R1",
+   "case_id": "S9-day-q6",
+   "seed": 3,
+   "stratum": "F"
+  },
+  "v0025": {
+   "arm": "C7",
+   "case_id": "S4-day-q5",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0026": {
+   "arm": "B0",
+   "case_id": "S7-day-q3",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0027": {
+   "arm": "B0",
+   "case_id": "S14-night-q1",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0028": {
+   "arm": "R2",
+   "case_id": "S6-night-q3",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0029": {
+   "arm": "R1",
+   "case_id": "S6-night-q1",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0030": {
+   "arm": "C7",
+   "case_id": "S9-night-q1",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0031": {
+   "arm": "B0",
+   "case_id": "S7-day-q4",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0032": {
+   "arm": "C7",
+   "case_id": "S7-night-q6",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0033": {
+   "arm": "R2",
+   "case_id": "S1-night-q5",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0034": {
+   "arm": "R1",
+   "case_id": "S14-night-q3",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0035": {
+   "arm": "R2",
+   "case_id": "S8-night-q6",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0036": {
+   "arm": "R1",
+   "case_id": "S2-night-q2",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0037": {
+   "arm": "R2",
+   "case_id": "S6-night-q3",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0038": {
+   "arm": "R2",
+   "case_id": "S12-day-q6",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0039": {
+   "arm": "R2",
+   "case_id": "S13-night-q4",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0040": {
+   "arm": "C7",
+   "case_id": "S11-night-q1",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0041": {
+   "arm": "C7",
+   "case_id": "S13-night-q1",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0042": {
+   "arm": "B0",
+   "case_id": "S10-day-q5",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0043": {
+   "arm": "R2",
+   "case_id": "S14-day-q6",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0044": {
+   "arm": "B0",
+   "case_id": "S4-day-q3",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0045": {
+   "arm": "C7",
+   "case_id": "S14-night-q3",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0046": {
+   "arm": "C7",
+   "case_id": "S2-night-q6",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0047": {
+   "arm": "R2",
+   "case_id": "S8-day-q5",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0048": {
+   "arm": "C7",
+   "case_id": "S11-day-q1",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0049": {
+   "arm": "R1",
+   "case_id": "S11-day-q1",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0050": {
+   "arm": "C7",
+   "case_id": "S10-night-q1",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0051": {
+   "arm": "R2",
+   "case_id": "S7-day-q1",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0052": {
+   "arm": "R2",
+   "case_id": "S11-day-q3",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0053": {
+   "arm": "R2",
+   "case_id": "S10-night-q5",
+   "seed": 1,
+   "stratum": "R"
+  },
+  "v0054": {
+   "arm": "R2",
+   "case_id": "S1-day-q3",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0055": {
+   "arm": "B0",
+   "case_id": "S5-night-q1",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0056": {
+   "arm": "B0",
+   "case_id": "S1-day-q6",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0057": {
+   "arm": "C7",
+   "case_id": "S1-day-q6",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0058": {
+   "arm": "R2",
+   "case_id": "S14-day-q6",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0059": {
+   "arm": "B0",
+   "case_id": "S8-night-q2",
+   "seed": 1,
+   "stratum": "R"
+  },
+  "v0060": {
+   "arm": "B0",
+   "case_id": "S12-night-q3",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0061": {
+   "arm": "R2",
+   "case_id": "S10-day-q3",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0062": {
+   "arm": "B0",
+   "case_id": "S12-night-q6",
+   "seed": 1,
+   "stratum": "R"
+  },
+  "v0063": {
+   "arm": "B0",
+   "case_id": "S1-day-q1",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0064": {
+   "arm": "B0",
+   "case_id": "S9-day-q1",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0065": {
+   "arm": "R2",
+   "case_id": "S10-night-q6",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0066": {
+   "arm": "R2",
+   "case_id": "S5-night-q6",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0067": {
+   "arm": "R2",
+   "case_id": "S11-night-q4",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0068": {
+   "arm": "C7",
+   "case_id": "S12-night-q3",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0069": {
+   "arm": "B0",
+   "case_id": "S8-night-q1",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0070": {
+   "arm": "B0",
+   "case_id": "S10-night-q1",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0071": {
+   "arm": "R2",
+   "case_id": "S10-day-q1",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0072": {
+   "arm": "C7",
+   "case_id": "S12-day-q3",
+   "seed": 1,
+   "stratum": "R"
+  },
+  "v0073": {
+   "arm": "R2",
+   "case_id": "S1-day-q6",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0074": {
+   "arm": "C7",
+   "case_id": "S2-day-q3",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0075": {
+   "arm": "C7",
+   "case_id": "S4-night-q2",
+   "seed": 1,
+   "stratum": "F"
+  },
+  "v0076": {
+   "arm": "C7",
+   "case_id": "S1-day-q2",
+   "seed": 1,
+   "stratum": "F"
+  },
+  "v0077": {
+   "arm": "C7",
+   "case_id": "S2-day-q4",
+   "seed": 3,
+   "stratum": "F"
+  },
+  "v0078": {
+   "arm": "C7",
+   "case_id": "S4-night-q2",
+   "seed": 4,
+   "stratum": "F"
+  },
+  "v0079": {
+   "arm": "C7",
+   "case_id": "S2-night-q6",
+   "seed": 1,
+   "stratum": "F"
+  },
+  "v0080": {
+   "arm": "R2",
+   "case_id": "S13-night-q5",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0081": {
+   "arm": "C7",
+   "case_id": "S5-night-q5",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0082": {
+   "arm": "R2",
+   "case_id": "S14-night-q6",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0083": {
+   "arm": "R2",
+   "case_id": "S11-night-q2",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0084": {
+   "arm": "R2",
+   "case_id": "S11-night-q4",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0085": {
+   "arm": "C7",
+   "case_id": "S3-night-q1",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0086": {
+   "arm": "R1",
+   "case_id": "S9-day-q5",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0087": {
+   "arm": "R2",
+   "case_id": "S5-night-q2",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0088": {
+   "arm": "R1",
+   "case_id": "S14-night-q3",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0089": {
+   "arm": "C7",
+   "case_id": "S14-day-q6",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0090": {
+   "arm": "B0",
+   "case_id": "S10-night-q6",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0091": {
+   "arm": "C7",
+   "case_id": "S12-day-q5",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0092": {
+   "arm": "R1",
+   "case_id": "S1-night-q4",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0093": {
+   "arm": "C7",
+   "case_id": "S5-night-q5",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0094": {
+   "arm": "R2",
+   "case_id": "S1-night-q5",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0095": {
+   "arm": "C7",
+   "case_id": "S9-night-q4",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0096": {
+   "arm": "C7",
+   "case_id": "S9-night-q2",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0097": {
+   "arm": "R1",
+   "case_id": "S6-night-q5",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0098": {
+   "arm": "C7",
+   "case_id": "S6-day-q6",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0099": {
+   "arm": "R2",
+   "case_id": "S11-day-q2",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0100": {
+   "arm": "R1",
+   "case_id": "S12-night-q4",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0101": {
+   "arm": "R1",
+   "case_id": "S9-day-q5",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0102": {
+   "arm": "B0",
+   "case_id": "S3-night-q5",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0103": {
+   "arm": "R2",
+   "case_id": "S9-day-q6",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0104": {
+   "arm": "C7",
+   "case_id": "S12-day-q1",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0105": {
+   "arm": "R1",
+   "case_id": "S10-day-q1",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0106": {
+   "arm": "B0",
+   "case_id": "S9-day-q1",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0107": {
+   "arm": "C7",
+   "case_id": "S7-day-q1",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0108": {
+   "arm": "C7",
+   "case_id": "S4-night-q4",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0109": {
+   "arm": "R2",
+   "case_id": "S12-day-q4",
+   "seed": 1,
+   "stratum": "R"
+  },
+  "v0110": {
+   "arm": "C7",
+   "case_id": "S12-day-q3",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0111": {
+   "arm": "R2",
+   "case_id": "S2-night-q6",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0112": {
+   "arm": "R2",
+   "case_id": "S9-day-q6",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0113": {
+   "arm": "B0",
+   "case_id": "S14-day-q2",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0114": {
+   "arm": "R2",
+   "case_id": "S2-day-q4",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0115": {
+   "arm": "R2",
+   "case_id": "S4-day-q2",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0116": {
+   "arm": "C7",
+   "case_id": "S6-night-q6",
+   "seed": 1,
+   "stratum": "R"
+  },
+  "v0117": {
+   "arm": "B0",
+   "case_id": "S11-day-q3",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0118": {
+   "arm": "R2",
+   "case_id": "S8-night-q4",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0119": {
+   "arm": "C7",
+   "case_id": "S3-night-q3",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0120": {
+   "arm": "R2",
+   "case_id": "S8-day-q3",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0121": {
+   "arm": "C7",
+   "case_id": "S2-night-q3",
+   "seed": 1,
+   "stratum": "R"
+  },
+  "v0122": {
+   "arm": "R2",
+   "case_id": "S5-night-q1",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0123": {
+   "arm": "R2",
+   "case_id": "S10-night-q6",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0124": {
+   "arm": "B0",
+   "case_id": "S1-night-q3",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0125": {
+   "arm": "B0",
+   "case_id": "S4-day-q3",
+   "seed": 1,
+   "stratum": "R"
+  },
+  "v0126": {
+   "arm": "R1",
+   "case_id": "S5-night-q6",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0127": {
+   "arm": "B0",
+   "case_id": "S12-night-q3",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0128": {
+   "arm": "R1",
+   "case_id": "S13-day-q3",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0129": {
+   "arm": "R1",
+   "case_id": "S6-night-q1",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0130": {
+   "arm": "R2",
+   "case_id": "S3-day-q2",
+   "seed": 2,
+   "stratum": "F"
+  },
+  "v0131": {
+   "arm": "R1",
+   "case_id": "S1-day-q5",
+   "seed": 4,
+   "stratum": "F"
+  },
+  "v0132": {
+   "arm": "B0",
+   "case_id": "S3-day-q2",
+   "seed": 2,
+   "stratum": "F"
+  },
+  "v0133": {
+   "arm": "R1",
+   "case_id": "S9-night-q5",
+   "seed": 1,
+   "stratum": "F"
+  },
+  "v0134": {
+   "arm": "R1",
+   "case_id": "S7-day-q4",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0135": {
+   "arm": "B0",
+   "case_id": "S1-night-q6",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0136": {
+   "arm": "C7",
+   "case_id": "S13-night-q2",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0137": {
+   "arm": "R2",
+   "case_id": "S9-night-q6",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0138": {
+   "arm": "C7",
+   "case_id": "S6-night-q4",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0139": {
+   "arm": "C7",
+   "case_id": "S3-night-q4",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0140": {
+   "arm": "R2",
+   "case_id": "S14-night-q2",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0141": {
+   "arm": "C7",
+   "case_id": "S9-night-q1",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0142": {
+   "arm": "R1",
+   "case_id": "S8-night-q1",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0143": {
+   "arm": "B0",
+   "case_id": "S6-night-q3",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0144": {
+   "arm": "R1",
+   "case_id": "S7-day-q2",
+   "seed": 4,
+   "stratum": "T"
+  },
+  "v0145": {
+   "arm": "R2",
+   "case_id": "S8-day-q1",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0146": {
+   "arm": "B0",
+   "case_id": "S2-day-q1",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0147": {
+   "arm": "R2",
+   "case_id": "S1-day-q6",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0148": {
+   "arm": "C7",
+   "case_id": "S7-night-q5",
+   "seed": 1,
+   "stratum": "T"
+  },
+  "v0149": {
+   "arm": "R1",
+   "case_id": "S8-day-q2",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0150": {
+   "arm": "R2",
+   "case_id": "S8-day-q5",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0151": {
+   "arm": "R1",
+   "case_id": "S13-day-q5",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0152": {
+   "arm": "R2",
+   "case_id": "S11-night-q5",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0153": {
+   "arm": "C7",
+   "case_id": "S2-night-q5",
+   "seed": 5,
+   "stratum": "T"
+  },
+  "v0154": {
+   "arm": "R1",
+   "case_id": "S11-night-q4",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0155": {
+   "arm": "B0",
+   "case_id": "S2-night-q2",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0156": {
+   "arm": "C7",
+   "case_id": "S4-night-q5",
+   "seed": 3,
+   "stratum": "T"
+  },
+  "v0157": {
+   "arm": "R2",
+   "case_id": "S12-night-q1",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0158": {
+   "arm": "R1",
+   "case_id": "S11-night-q1",
+   "seed": 2,
+   "stratum": "T"
+  },
+  "v0159": {
+   "arm": "B0",
+   "case_id": "S4-night-q2",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0160": {
+   "arm": "C7",
+   "case_id": "S3-night-q5",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0161": {
+   "arm": "B0",
+   "case_id": "S1-day-q3",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0162": {
+   "arm": "C7",
+   "case_id": "S14-night-q1",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0163": {
+   "arm": "B0",
+   "case_id": "S12-night-q3",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0164": {
+   "arm": "B0",
+   "case_id": "S13-night-q2",
+   "seed": 1,
+   "stratum": "R"
+  },
+  "v0165": {
+   "arm": "B0",
+   "case_id": "S4-day-q4",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0166": {
+   "arm": "C7",
+   "case_id": "S11-day-q3",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0167": {
+   "arm": "R1",
+   "case_id": "S14-day-q1",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0168": {
+   "arm": "B0",
+   "case_id": "S4-day-q3",
+   "seed": 1,
+   "stratum": "R"
+  },
+  "v0169": {
+   "arm": "R2",
+   "case_id": "S4-day-q4",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0170": {
+   "arm": "R1",
+   "case_id": "S5-night-q2",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0171": {
+   "arm": "B0",
+   "case_id": "S2-day-q5",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0172": {
+   "arm": "R2",
+   "case_id": "S4-night-q1",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0173": {
+   "arm": "R2",
+   "case_id": "S10-day-q5",
+   "seed": 1,
+   "stratum": "R"
+  },
+  "v0174": {
+   "arm": "B0",
+   "case_id": "S9-night-q2",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0175": {
+   "arm": "R1",
+   "case_id": "S6-day-q4",
+   "seed": 2,
+   "stratum": "R"
+  },
+  "v0176": {
+   "arm": "R2",
+   "case_id": "S9-night-q3",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0177": {
+   "arm": "C7",
+   "case_id": "S9-night-q4",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0178": {
+   "arm": "B0",
+   "case_id": "S4-day-q2",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0179": {
+   "arm": "R1",
+   "case_id": "S3-day-q1",
+   "seed": 5,
+   "stratum": "R"
+  },
+  "v0180": {
+   "arm": "C7",
+   "case_id": "S11-night-q6",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0181": {
+   "arm": "B0",
+   "case_id": "S5-day-q2",
+   "seed": 3,
+   "stratum": "R"
+  },
+  "v0182": {
+   "arm": "C7",
+   "case_id": "S10-night-q4",
+   "seed": 4,
+   "stratum": "R"
+  },
+  "v0183": {
+   "arm": "R2",
+   "case_id": "S8-day-q1",
+   "seed": 3,
+   "stratum": "R"
+  }
+ }
+}

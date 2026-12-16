@@ -1,0 +1,32 @@
+{
+  "git_commit": "0cc0127498aa6244c5c6fabcb762bfb5827634af",
+  "git_dirty_in_experiment": false,
+  "hashes": {
+    "PLAN.md": "1522e82a5bdb861affde02f6938edc10d23d2c2957763cae876ab3bd65eb3f62",
+    "exporter/Program.cs": "b37ca815c24e09726aef94dc67b6542f738036512664778575b4ad6d057148c1",
+    "e1/lexicon.py": "f475b3f1edf79d8b3050d555816b144850a55b44f4a069e5bd46eb37ad46c690",
+    "e1/verifiers.py": "8bb1f47c265a17784c9275583bbad0bc63595e53de8fc63ddf23228635efc28b",
+    "e1/run.py": "43ca2037342d06b63d5942229feede9c4a2ffba53228821a6fb65abf13e8bfaa",
+    "e1/analyze.py": "3c2b7ed929b5ca0a7811eb687f0455669dfb9693649f1a8d07a0723521698ac0",
+    "e1/validate.py": "23a5b3992fca66b04236d5d814ba7b36757ff4eeeda59288b4e9b3bd48f7a232",
+    "e1/score.py": "97c011af496843b73effe976f0336a1f0cd543f077da69054c4d5ffed9cb7691",
+    "tests/test_verifiers.py": "2350361847aa63d24c156c6e6628834a00c82e6c2e783cda49c0f367bfc5a047",
+    "tests/test_cases.py": "648cd5ac90d2bc230d645963ec0022b2b6e76751a60f36a313e8752d4f208bb1",
+    "data/cases.json": "8d857abd1fae6f9dfdb369d27b6e45785c8100c4928ee43e28654768b1c9135b"
+  },
+  "ollama_version": "0.40.8",
+  "gpu": "NVIDIA GeForce RTX 3060, 610.88, 12288 MiB",
+  "shuffle_seed": 2026,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "models": {
+    "qwen2.5:1.5b": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "qwen2.5:7b": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+  },
+  "started": "2026-12-16T14:43:45-0600"
+}

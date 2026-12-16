@@ -1,0 +1,41 @@
+{
+  "note": "Exploratory, not pre-registered: good rate by question template and arm.",
+  "by_question": {
+    "What's the next big threat I should prepare for?": {
+      "B0": 0.779,
+      "R1": 0.793,
+      "R2": 0.779,
+      "C7": 0.893
+    },
+    "What should I focus on at this point in my adventure?": {
+      "R1": 0.35,
+      "B0": 0.0,
+      "R2": 0.014,
+      "C7": 0.329
+    },
+    "Which boss should I go after now?": {
+      "B0": 0.614,
+      "R1": 0.857,
+      "R2": 0.614,
+      "C7": 0.829
+    },
+    "I feel ready for a real challenge. Any ideas?": {
+      "R1": 0.764,
+      "B0": 0.164,
+      "R2": 0.15,
+      "C7": 0.457
+    },
+    "What should I fight next?": {
+      "R1": 0.857,
+      "B0": 0.686,
+      "R2": 0.686,
+      "C7": 0.621
+    },
+    "I want to get stronger. What's my next goal?": {
+      "R1": 0.643,
+      "B0": 0.157,
+      "R2": 0.157,
+      "C7": 0.321
+    }
+  }
+}
