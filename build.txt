@@ -4,4 +4,4 @@ hideCode = false
 hideResources = false
 includeSource = true
 version = 0.1.0
-buildIgnore = tests/*, bin/*, obj/*, agents/*, harness/*, docs/*, AGENTS.md, GLOSSARY.md, ROADMAP.md, MOD_OVERVIEW.md
+buildIgnore = tests/*, experiments/*, bin/*, obj/*, agents/*, harness/*, docs/*, AGENTS.md, GLOSSARY.md, ROADMAP.md, MOD_OVERVIEW.md
