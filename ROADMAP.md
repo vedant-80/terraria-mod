@@ -2,7 +2,7 @@
 
 ## First iteration — local single-player conversations
 
-Implement Guide, Merchant and Nurse personalities, local Ollama discovery/readiness/model selection, dedicated conversation UI, bounded Markdown memory and affinity, and Merchant buying adjustments. Preserve legacy weapon work in a recoverable archive.
+Implement Guide, Merchant and Nurse personalities, local Ollama discovery/readiness/model selection, dedicated conversation UI, bounded Markdown memory and affinity, and Merchant buying adjustments.
 
 Completion requires core tests, independent review, a real installed-version build and the manual checks in docs/VALIDATION.md. A missing game/toolchain is a blocker to release, not evidence of gameplay correctness.
 

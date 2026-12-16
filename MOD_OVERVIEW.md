@@ -18,4 +18,4 @@ Players install Ollama and a model separately; qwen2.5:1.5b is the starter recom
 
 Multiplayer conversation/pricing is disabled in v1. Future multiplayer will use server-owned state/inference, isolated per-player memory and bounded total storage, evicting old conversation text before separately capped relationship records. Stable identities and bounded storage seams are implemented now; networking and player authentication are deferred.
 
-Legacy Imperial weapon sources/assets are recoverably archived, excluded from compilation and packaging. Existing saved weapons become unloaded items until restored; no destructive world/item migration is performed. The one-Dirt-Block iteration recipe policy remains for any future craftable content.
+The retired Imperial weapon sources, assets and archive were removed on 2026-12-16; recover them from git history if ever needed. Saved ImperialSword items remain unloaded items; no destructive world/item migration is performed.

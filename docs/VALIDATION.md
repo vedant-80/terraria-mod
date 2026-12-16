@@ -7,7 +7,6 @@ Run from NewMod:
 ```sh
 DOTNET_CLI_HOME=/tmp/tmod-dotnet-home dotnet run --project tests/ConversationCore/ConversationCore.csproj --configfile tests/NuGet.Config
 DOTNET_CLI_HOME=/tmp/tmod-dotnet-home bash harness/helpers/build.sh
-python3 harness/helpers/check_weapon_assets.py
 git diff --check
 ```
 
@@ -15,7 +14,7 @@ The standalone core project uses actual .NET 8, no Terraria stubs and no NuGet d
 
 ## Manual acceptance checklist (not yet run)
 
-1. Build/load against an installed, recorded tModLoader/Terraria version. Load existing character/world with legacy ImperialSword: expect unloaded item, no deletion/migration. Recover matching source/assets from archive if desired.
+1. Build/load against an installed, recorded tModLoader/Terraria version. Load existing character/world with legacy ImperialSword: expect unloaded item, no deletion/migration.
 2. Verify that a saved qwen2.5:1.5b preference is labeled not verified until discovery succeeds. With Ollama missing/stopped, settings must report it unreachable after refresh and must not imply the preferred model is installed. With an empty catalog, show a reachable runtime and no installed models. Stop Ollama after successful discovery and retry; stale model entries must clear on connection failure. Sending/testing before verification must show an actionable setup message without inference. On clean Windows installation follow LOCAL_SETUP.md. Test missing/stopped Ollama, no models, selected model removed, another installed local model, cloud alias rejection, failed structured output and successful readiness latency.
 3. Visit Guide/Merchant/Nurse: right-click shows Talk in the native dialogue button row, with no floating launcher or conversation panel. Click Talk to open the conversation. Normal vanilla buttons still work. Other NPCs show no Talk button. Test four suggested questions, progression-dependent fourth question, typing after clicking the input, backspace, 300-character typing/paste, Unicode, long wrapped replies, narrow resolution, high UI scale, mouse scroll and keyboard focus release on clicking outside, Send, Cancel, Escape, close, settings, NPC switch, death and world exit. Verify Talk placement beside long Nurse prices and localized labels, including when Happiness is absent in a remix world. No gamepad-specific navigation is promised in this preview.
 4. Turn autopause on: reply/status still arrive. Cancel mid-request, close panel, switch NPCs, die or leave world; no late reply/affinity/memory appears. A reply already accepted may finish its background save.
